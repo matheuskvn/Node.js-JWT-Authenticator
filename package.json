@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-jwt-authentication",
+  "version": "1.0.0",
+  "description": "A Node.js authenticator using JSON Web Token",
+  "license": "ISC",
+  "author": "Brandt de Moura Matheus Kevin Levi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "envconfig": "^1.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^10.0.0"
+  }
+}
